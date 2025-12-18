@@ -1,0 +1,17 @@
+Ivan;+380991112233;ivan@gmail.com
+Oksana;+380501234567;oksana@gmail.com
+Ivan;+380991112233;ivan@gmail.com
+Oksana;+380501234567;oksana@gmail.com
+Andrii;+380671234890;andrii@gmail.com
+Maria;+380931112244;maria@gmail.com
+Dmytro;+380951234567;dmytro@gmail.com
+Olena;+380681998877;olena@gmail.com
+Serhii;+380731234111;serhii@gmail.com
+Natalia;+380662221133;natalia@gmail.com
+Bohdan;+380982345678;bohdan@gmail.com
+Yuliia;+380631112299;yuliia@gmail.com
+Maksym;+380991009090;maksym@gmail.com
+Iryna;+380501010101;iryna@gmail.com
+Artem;+380671010202;artem@gmail.com
+Kateryna;+380931010303;kateryna@gmail.com
+Roman;+380951010404;roman@gmail.com
